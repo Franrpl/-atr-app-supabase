@@ -1,0 +1,9 @@
+{
+  "name": "ATR Trainer",
+  "short_name": "ATR",
+  "start_url": "/hoy",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#127fe0",
+  "icons": []
+}
